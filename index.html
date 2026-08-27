@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Muhanmad's Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Muhanmad</a>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <h1 class="hero-title">Hi, I'm <span class="highlight">Muhanmad</span></h1>
+      <p class="hero-subtitle">Full-Stack Developer crafting responsive, user-centric web experiences.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects-section" id="projects">
+    <div class="section-header">
+      <h2>Featured Projects</h2>
+      <p>A selection of work I've built or contributed to.</p>
+    </div>
+    <div class="projects-grid">
+      <article class="project-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5c3a3e2a3f4?auto=format&fit=crop&w=600&h=400&q=80" alt="Project 1" class="project-image" />
+        </img>
+        <div class="project-content">
+          <h3 class="project-title">E-Commerce Dashboard</h3>
+          <p class="project-description">A responsive analytics dashboard for an e-commerce platform, featuring real-time sales tracking, inventory management, and customer insights.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span>
+          </div>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d65c1586?auto=format&fit=crop&w=600&h=400&q=80" alt="Project 2" class="project-image" />
+        </img>
+        <div class="project-content">
+          <h3 class="project-title">TaskFlow</h3>
+          <p class="project-description">A collaborative task management application with drag-and-drop Kanban boards, real-time updates, and team productivity analytics.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Vue.js</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">CSS</span>
+          </div>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <img src="https://images.unsplash.com/photo-1508780709617-7b5b1d9e3a8a?auto=format&fit=crop&w=600&h=400&q=80" alt="Project 3" class="project-image" />
+        </img>
+        <div class="project-content">
+          <h3 class="project-title">RecipeShare</h3>
+          <p class="project-description">A social recipe sharing platform where users can create, share, and discover recipes with meal planning and grocery list integration.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">GraphQL</span>
+          </div>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <h2>Let's Connect</h2>
+    <p>I'm open to new opportunities and collaborations. Feel free to reach out!</p>
+    <a href="mailto:hello@example.com" class="btn btn-primary">Email Me</a>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Muhanmad. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Mobile navigation toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      navToggle.classList.toggle('open');
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        navMenu.classList.remove('active');
+        navToggle.classList.remove('open');
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>

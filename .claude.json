@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "env": {
+    "ANTHROPIC_API_KEY": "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",
+    "PRIMARY_MODEL": "openrouter/free",
+    "SUB_AGENT_MODEL": "openrouter/free",
+    "SUMMARY_MODEL": "openrouter/free"
+  }
+}
